@@ -86,6 +86,7 @@
         color: var(--ink);
       }
       .hero .quote small { display: block; margin-top: 4px; font-family: inherit; color: var(--muted); font-size: 0.85rem; }
+      .hero .quote .quote-br { display: none; }
 
       /* ---------- Layout ---------- */
       .layout { display: grid; gap: 28px; align-items: start; }
@@ -564,7 +565,8 @@
       @media (max-width: 640px) {
         .wrap { padding-top: 18px; }
         .hero { padding-bottom: 18px; }
-        .hero .quote { margin-top: 12px; }
+        .hero .quote { margin-top: 12px; line-height: 1.65; }
+        .hero .quote .quote-br { display: block; }
         .panel { padding: 20px 18px; }
         .step + .step { margin-top: 22px; }
         .cat { min-height: 70px; padding: 12px; }
@@ -588,7 +590,7 @@
         <div class="ornament" aria-hidden="true">✦ ✦ ✦</div>
         <h1>타츠미의 <span class="accent">축복 상담소</span></h1>
         <p>마음이 조금 무거운 날, 조용히 들러주세요. 지금의 마음에 맞는 축복 카드를 한 장 뽑아 드릴게요.</p>
-        <p class="quote">“당신에게 필요한 말씀이, 오늘 꼭 닿기를.”<small>— 카제하야 타츠미</small></p>
+        <p class="quote">“당신에게 필요한 말씀이,<br class="quote-br" /> 오늘 꼭 닿기를.”<small>— 카제하야 타츠미</small></p>
       </header>
 
       <div class="layout">
